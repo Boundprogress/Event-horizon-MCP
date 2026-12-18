@@ -234,7 +234,7 @@ obs = session.perceive()
 session.close()
 ```
 
-> 更多文档：[用户文档](docs/README.md) · [能力与边界](docs/CAPABILITIES.md) · [常见问答](docs/FAQ.md) · [与 Browser Use / Playwright MCP 对比](docs/BROWSER_USE_COMPARISON.md)
+> 更多文档：[用户文档](docs/README.md) · [能力与边界](docs/CAPABILITIES.md) · [企业后台横评与训练数据样本](docs/BENCHMARK_AND_TRAINING_DATA.md) · [常见问答](docs/FAQ.md) · [与 Browser Use / Playwright MCP 对比](docs/BROWSER_USE_COMPARISON.md)
 
 ---
 

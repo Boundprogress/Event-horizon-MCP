@@ -18,12 +18,12 @@
       "sha256": "1af87ef026ff5bde84b061f9607c77cd8320ca92da1e73a55254a6d0b2828237"
     },
     "README.md": {
-      "bytes": 23013,
-      "sha256": "110d391519a32939871d059f50ff53374fe92d12d99ccac2ee396c64d89de089"
+      "bytes": 23090,
+      "sha256": "02b404cd05ef402c4105ea0308db5035435b1d04c894f9221ca0974e225e28bc"
     },
     "README.zh-CN.md": {
-      "bytes": 19448,
-      "sha256": "e7764248618e4b40ffbd72aa925ef68fa8f647e14e322a9de2b3b377484c7b11"
+      "bytes": 19530,
+      "sha256": "8e53fa93a68ba4c1922596f46ee918bc111b9ce2a33e238d575093672f822909"
     },
     "VERSION": {
       "bytes": 22,
@@ -65,6 +65,14 @@
       "bytes": 64205,
       "sha256": "d7f3c8d9ce5ec8097d9c4a56b41b342c2d5e9fd687a839ddc200a8e96aee9420"
     },
+    "docs/BENCHMARK_AND_TRAINING_DATA.en.md": {
+      "bytes": 6802,
+      "sha256": "e32c0ed4b57aea24e1ee8885427547ef4745e132c4978ac904c43c01e1f87ff8"
+    },
+    "docs/BENCHMARK_AND_TRAINING_DATA.md": {
+      "bytes": 6623,
+      "sha256": "d4a3248756c82fff0a883ec23f3c6bb1e8f87acca4d8fa1fe283f769aca087c8"
+    },
     "docs/BROWSER_USE_COMPARISON.en.md": {
       "bytes": 4645,
       "sha256": "a135f46bf58c41c76dbaedba4bf4cbd201424b52d65e442a9a0556387adc1282"
@@ -98,12 +106,12 @@
       "sha256": "d863c660359c38e52ad07747f834084e75ccd314e6d794df5381b619af1b7c96"
     },
     "docs/README.en.md": {
-      "bytes": 685,
-      "sha256": "676f1531f46a08eaacfb911a3b76235838dbb2902b148e00e9011db5fb5b9283"
+      "bytes": 796,
+      "sha256": "f01767dffd7ea6033c7d82510c77b6b1385baccdeb699fbcd62c711c44289207"
     },
     "docs/README.md": {
-      "bytes": 571,
-      "sha256": "6ff3fcef668e7c1bae70c22d7df8c8aa2a52b600aec80799c6173be30b9c4b0c"
+      "bytes": 674,
+      "sha256": "81ac00294c4f5b06cd29a915b3e5f2f025f8bfa2bf35b2a138ca9ff819d29514"
     },
     "eh.py": {
       "bytes": 5687,

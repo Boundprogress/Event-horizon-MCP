@@ -258,7 +258,7 @@ obs = session.perceive()
 session.close()
 ```
 
-> Full client setup & troubleshooting: [Client Docs](docs/README.en.md) · [Capabilities](docs/CAPABILITIES.en.md) · [FAQ](docs/FAQ.en.md) · [Comparison with Browser Use & Playwright MCP](docs/BROWSER_USE_COMPARISON.en.md)
+> Full client setup & benchmarks: [Client Docs](docs/README.en.md) · [Capabilities](docs/CAPABILITIES.en.md) · [Enterprise Benchmark & Training Data](docs/BENCHMARK_AND_TRAINING_DATA.en.md) · [FAQ](docs/FAQ.en.md) · [Comparison with Browser Use & Playwright MCP](docs/BROWSER_USE_COMPARISON.en.md)
 
 ---
 

@@ -6,6 +6,7 @@
 - [启动、激活和接入 Agent](../README.md#想用)
 - [0 条站点规则：网页操作、核对与交付](CAPABILITIES.md)
 - [从网页操作到可核对的交付](BROWSER_USE_COMPARISON.md)
+- [企业后台横评、白盒训练数据样本与学生模型实证](BENCHMARK_AND_TRAINING_DATA.md)
 - [历史公开演示](DEMO_EVIDENCE.md)
 - [常见问题](FAQ.md)
 - 订阅服务使用协议请在客户端内阅读
