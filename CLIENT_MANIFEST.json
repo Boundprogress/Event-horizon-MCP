@@ -170,8 +170,8 @@
       "sha256": "64d708b3515ff577ef09aa12c178703bc6a264dc2458c574abe67e330a29ccfa"
     },
     "terms.html": {
-      "bytes": 41286,
-      "sha256": "d2b7e9224b118be3c89bebca36f3a7ce78569ff4e460e0805f5c1befd24a521c"
+      "bytes": 42229,
+      "sha256": "96c798830fa5cee03d03f1268cb8a8a0968be551b5fa38fb231ec9f8ccb818f9"
     },
     "tests/test_acp_sdk_and_cli_tool.py": {
       "bytes": 11930,
